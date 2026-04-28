@@ -35,4 +35,29 @@ Used IPL dataset (Season 1–10)
 - Deploy as web app (Streamlit)
 - Add live match prediction
 
+
+
+
+
+
+
+
+
+# Example input
+batting_team = "RCB"
+bowling_team = "CSK"
+overs = 15.2
+runs = 120
+wickets = 3
+
+# Convert input into model format 
+# Example (simple):
+input_data = [[120, 3, 15.2]]  # adjust based on your model features
+
+# Prediction
+prediction = model.predict(input_data)
+
+print("Predicted Score:", int(prediction[0]))
+
+Predicted Score: 178
 ---
