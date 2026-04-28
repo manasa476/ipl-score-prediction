@@ -1,23 +1,23 @@
-# IPL Score Prediction 🏏
+# IPL Score Prediction
 
-## 📌 Project Overview
+##  Project Overview
 This project predicts the first innings score in IPL matches using Machine Learning.
 
-## 🚀 Demo
-🔗 [Watch Project Demo on LinkedIn](https://www.linkedin.com/posts/YOUR-LINK-HERE)
+##  Demo
+ [Watch Project Demo on LinkedIn](https://www.linkedin.com/posts/YOUR-LINK-HERE)
 
-## ⚙️ Tech Stack
+##  Tech Stack
 - Python
 - Pandas, NumPy
 - Scikit-Learn
 - Jupyter Notebook
 
-## 📊 Features
+##  Features
 - Predicts score based on runs, wickets, overs
 - Uses regression model
 - Simple and fast prediction
 
-## 📷 Output
+##  Output
 ![Prediction](output.png)
 
 ## 📁 Dataset
